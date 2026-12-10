@@ -6,7 +6,7 @@
 
 <p align="center">
   <b>A reverse-engineered Spotify app for Android. Not finished yet. (undone project)</b><br>
-  <sub>Full-length streams from Audius and the Internet Archive, plus local audio files. Free, no ads, no sign-in.</sub>
+  <sub>Full-length music playback, local audio files, offline downloads, and a 5-band equalizer. Free, no ads, no sign-in.</sub>
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@
   <tr>
     <td align="center" width="25%"><img src="assets/tour/home.jpg" width="190" alt="Home screen with genre filters, curated playlists, Picked for you, and the active mini player"></td>
     <td align="center" width="25%"><img src="assets/tour/search.jpg" width="190" alt="Search screen with recent searches, genre vibes, and Browse all categories"></td>
-    <td align="center" width="25%"><img src="assets/tour/playlist.jpg" width="190" alt="Playlist screen showing Hot & New on Audius with offline download toggle and FULL stream badges"></td>
+    <td align="center" width="25%"><img src="assets/tour/playlist.jpg" width="190" alt="Playlist screen with curated tracks, offline download toggle and FULL stream badges"></td>
     <td align="center" width="25%"><img src="assets/tour/now-playing.jpg" width="190" alt="Now Playing screen showing PLAYING FROM SPOTIBAI, album artwork, playback controls and lyrics"></td>
   </tr>
   <tr>
@@ -51,11 +51,9 @@
 
 ## About
 
-Spotibai is a reverse-engineered Spotify app for Android built with Flutter. It plays full-length songs from Audius, the Internet Archive, and local audio files (`MP3`, `M4A`, `WAV`) stored on your phone.
+Spotibai is a reverse-engineered Spotify app for Android built with Flutter. It brings together a dark Spotify-style player with genre filters, search, curated playlists, synced lyrics, offline downloads, local audio playback (`MP3`, `M4A`, `WAV`), and a 5-band hardware equalizer.
 
-Before a track plays, Spotibai checks that a verified full-length stream is available. Deezer and iTunes are only used for charts, song metadata, and artwork. If a song only has a 30-second preview, the app marks it as preview-only instead of playing a short clip.
-
-You don't need an account to listen, and there are no ads or analytics. Your playlists, liked songs, listening history, and offline downloads stay on your device, and the app's own HTTP client refuses requests to known ad and tracking domains.
+You don't need an account to listen, and there are no ads or analytics. Your playlists, liked songs, listening history, and offline downloads stay on your device, and the app blocks requests to known ad and tracking domains.
 
 I started making Spotibai in the Philippines as a personal project, and it is not finished yet (**undone project**).
 
