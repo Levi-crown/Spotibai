@@ -9,12 +9,6 @@
   <sub>Full-length music playback, local audio files, offline downloads, and a 5-band equalizer. Free, no ads, no sign-in.</sub>
 </p>
 
-<p align="center">
-  <a href="https://flutter.dev"><img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"></a>
-  <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"></a>
-  <a href="https://developer.android.com"><img src="https://img.shields.io/badge/Android-34A853?style=for-the-badge&logo=android&logoColor=white" alt="Android"></a>
-</p>
-
 > [!NOTE]
 > This is an **undone project** and is not finished yet, so there is no public APK release. This repository is kept as a showcase of what has been built so far.
 
@@ -51,7 +45,7 @@
 
 ## About
 
-Spotibai is a reverse-engineered Spotify app for Android built with Flutter. It brings together a dark Spotify-style player with genre filters, search, curated playlists, synced lyrics, offline downloads, local audio playback (`MP3`, `M4A`, `WAV`), and a 5-band hardware equalizer.
+Spotibai is a reverse-engineered Spotify app for Android. It brings together a dark Spotify-style player with genre filters, search, curated playlists, synced lyrics, offline downloads, local audio playback (`MP3`, `M4A`, `WAV`), and a 5-band hardware equalizer.
 
 You don't need an account to listen, and there are no ads or analytics. Your playlists, liked songs, listening history, and offline downloads stay on your device, and the app blocks requests to known ad and tracking domains.
 
