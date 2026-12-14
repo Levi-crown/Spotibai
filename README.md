@@ -18,10 +18,10 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><img src="assets/tour/home.jpg" width="190" alt="Home screen with genre filters, curated playlists, Picked for you, and the active mini player"></td>
-    <td align="center" width="25%"><img src="assets/tour/search.jpg" width="190" alt="Search screen with recent searches, genre vibes, and Browse all categories"></td>
-    <td align="center" width="25%"><img src="assets/tour/playlist.jpg" width="190" alt="Album screen for The Diary Of Alicia Keys 20 with the track list, download button and shuffle play"></td>
-    <td align="center" width="25%"><img src="assets/tour/now-playing.jpg" width="190" alt="Now Playing screen with album artwork, seek bar, playback controls, sleep timer and synced lyrics"></td>
+    <td align="center" width="25%"><img src="assets/screens/home.jpg" width="190" alt="Home screen with genre filters, curated playlists, Picked for you, and the active mini player"></td>
+    <td align="center" width="25%"><img src="assets/screens/search.jpg" width="190" alt="Search screen with recent searches, genre vibes, and Browse all categories"></td>
+    <td align="center" width="25%"><img src="assets/screens/playlist.jpg" width="190" alt="Album screen for The Diary Of Alicia Keys 20 with the track list, download button and shuffle play"></td>
+    <td align="center" width="25%"><img src="assets/screens/now-playing.jpg" width="190" alt="Now Playing screen with album artwork, seek bar, playback controls, sleep timer and synced lyrics"></td>
   </tr>
   <tr>
     <td align="center"><sub>Home</sub></td>
@@ -30,10 +30,10 @@
     <td align="center"><sub>Now Playing</sub></td>
   </tr>
   <tr>
-    <td align="center" width="25%"><img src="assets/tour/library.jpg" width="190" alt="Your Library with Liked Songs, Recently Played, Offline Downloads, Local Files and custom playlists"></td>
-    <td align="center" width="25%"><img src="assets/tour/menu.jpg" width="190" alt="Navigation drawer with profile, Recents, Liked Songs, Offline Downloads, Equalizer and Settings"></td>
-    <td align="center" width="25%"><img src="assets/tour/equalizer.jpg" width="190" alt="Equalizer and Sound screen with hardware 5-band Android EQ sliders, presets and playback speed"></td>
-    <td align="center" width="25%"><img src="assets/tour/settings.jpg" width="190" alt="Settings and privacy screen showing audio quality, storage, music sources and Spotibai 1.0.0"></td>
+    <td align="center" width="25%"><img src="assets/screens/library.jpg" width="190" alt="Your Library with Liked Songs, Recently Played, Offline Downloads, Local Files and custom playlists"></td>
+    <td align="center" width="25%"><img src="assets/screens/menu.jpg" width="190" alt="Navigation drawer with profile, Recents, Liked Songs, Offline Downloads, Equalizer and Settings"></td>
+    <td align="center" width="25%"><img src="assets/screens/equalizer.jpg" width="190" alt="Equalizer and Sound screen with hardware 5-band Android EQ sliders, presets and playback speed"></td>
+    <td align="center" width="25%"><img src="assets/screens/settings.jpg" width="190" alt="Settings and privacy screen showing audio quality, storage, music sources and Spotibai 1.0.0"></td>
   </tr>
   <tr>
     <td align="center"><sub>Your Library</sub></td>
