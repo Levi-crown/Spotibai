@@ -5,7 +5,7 @@
 <h1 align="center">Spotibai</h1>
 
 <p align="center">
-  <b>A reverse-engineered Spotify app for Android. Not finished yet. (undone project)</b><br>
+  <b>A Spotify-inspired music app for Android. Not finished yet. (undone project)</b><br>
   <sub>Full-length music playback, local audio files, offline downloads, and a 5-band equalizer. Free, no ads, no sign-in.</sub>
 </p>
 
@@ -20,8 +20,8 @@
   <tr>
     <td align="center" width="25%"><img src="assets/tour/home.jpg" width="190" alt="Home screen with genre filters, curated playlists, Picked for you, and the active mini player"></td>
     <td align="center" width="25%"><img src="assets/tour/search.jpg" width="190" alt="Search screen with recent searches, genre vibes, and Browse all categories"></td>
-    <td align="center" width="25%"><img src="assets/tour/playlist.jpg" width="190" alt="Playlist screen with curated tracks, offline download toggle and FULL stream badges"></td>
-    <td align="center" width="25%"><img src="assets/tour/now-playing.jpg" width="190" alt="Now Playing screen showing PLAYING FROM SPOTIBAI, album artwork, playback controls and lyrics"></td>
+    <td align="center" width="25%"><img src="assets/tour/playlist.jpg" width="190" alt="Album screen for The Diary Of Alicia Keys 20 with the track list, download button and shuffle play"></td>
+    <td align="center" width="25%"><img src="assets/tour/now-playing.jpg" width="190" alt="Now Playing screen with album artwork, seek bar, playback controls, sleep timer and synced lyrics"></td>
   </tr>
   <tr>
     <td align="center"><sub>Home</sub></td>
@@ -45,9 +45,12 @@
 
 ## About
 
-Spotibai is a reverse-engineered Spotify app for Android. It brings together a dark Spotify-style player with genre filters, search, curated playlists, synced lyrics, offline downloads, local audio playback (`MP3`, `M4A`, `WAV`), and a 5-band hardware equalizer.
+Spotibai is an independent music app for Android, inspired by the look and feel of Spotify. It brings together a dark player with genre filters, search, curated playlists, synced lyrics, offline downloads, local audio playback (`MP3`, `M4A`, `WAV`), and a 5-band hardware equalizer.
 
 You don't need an account to listen, and there are no ads or analytics. Your playlists, liked songs, listening history, and offline downloads stay on your device, and the app blocks requests to known ad and tracking domains.
+
+> [!IMPORTANT]
+> Spotibai is **not affiliated with, endorsed by, or connected to Spotify**. It does not use, crack, or reverse-engineer the Spotify API or any Spotify service, and the app never contacts a Spotify server. It also has no Spotify login and does not use Spotify accounts or Spotify content. "Spotify" is a trademark of Spotify AB.
 
 I started making Spotibai in the Philippines as a personal project, and it is not finished yet (**undone project**).
 
