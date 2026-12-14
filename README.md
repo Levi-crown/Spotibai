@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.png" width="110" alt="Spotibai logo">
+  <img src="assets/logo-red.png" width="110" alt="Spotibai logo">
 </p>
 
 <h1 align="center">Spotibai</h1>
